@@ -854,6 +854,26 @@
       "locked": false
     },
     {
+      "relativePath": "ideas/Idea Modular Engines.md",
+      "boardX": 6190,
+      "boardY": 1739,
+      "categoryId": "d0000009",
+      "cardSize": "minimum",
+      "customWidth": 700,
+      "customHeight": 726.2222222222222,
+      "locked": false
+    },
+    {
+      "relativePath": "ideas/Idea Garage Exits.md",
+      "boardX": 6190,
+      "boardY": 2490,
+      "categoryId": "d0000009",
+      "cardSize": "minimum",
+      "customWidth": 700,
+      "customHeight": 756.3076923076924,
+      "locked": false
+    },
+    {
       "relativePath": "ideas/Idea Parts Shops.md",
       "boardX": 4645,
       "boardY": 3510,
@@ -1104,8 +1124,8 @@
     {
       "id": "a1000012",
       "text": "MOD IDEAS",
-      "boardX": 4981.6,
-      "boardY": 1569.2000000000003,
+      "boardX": 4650.523076923077,
+      "boardY": 1545.883760683761,
       "locked": true,
       "fontFamily": "Arial",
       "fontSize": 44,
@@ -1113,7 +1133,7 @@
       "bold": true,
       "italic": false,
       "backgroundColor": "#2A0F1F",
-      "customWidth": 700,
+      "customWidth": 2249.511111111112,
       "customHeight": 120
     },
     {
