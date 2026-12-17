@@ -855,18 +855,18 @@
     },
     {
       "relativePath": "ideas/Idea Modular Engines.md",
-      "boardX": 6190,
-      "boardY": 1739,
+      "boardX": 6174,
+      "boardY": 2615.8,
       "categoryId": "d0000009",
       "cardSize": "minimum",
       "customWidth": 700,
-      "customHeight": 726.2222222222222,
+      "customHeight": 1011.0222222222224,
       "locked": false
     },
     {
       "relativePath": "ideas/Idea Garage Exits.md",
-      "boardX": 6190,
-      "boardY": 2490,
+      "boardX": 6178.800000000001,
+      "boardY": 1782.8,
       "categoryId": "d0000009",
       "cardSize": "minimum",
       "customWidth": 700,
