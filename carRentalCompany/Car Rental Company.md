@@ -1,0 +1,30 @@
+# Car Rental Company
+<p align="center">
+  <img src="crc-logo.png" width="380" alt="">
+</p>
+
+**Status:** Released · **Version:** 1.1.1 · **Updated:** 2026-12-16
+**Requires:** [[BlastCoreOS]] 0.2.2+, [[UITK Framework]] 0.4.1+
+**Optional:** [[Simple Console]]
+
+The carrental.com site in [[BCOS Browser]]. The player rents out cars from the garage, and those same cars come back with real part wear.
+
+## Features
+- [[CRC Fleet]]
+- [[CRC Work Car]]
+- [[CRC Staff]]
+- [[CRC Finance]]
+- [[CRC Reviews]]
+- [[CRC Trends]]
+- [[CRC Insurance]]
+- [[CRC Settings]]
+
+## Done
+- The company lives on the save, with its own lot, account, and fleet
+- Customers order cars for the day. Drivers deliver them and bring them back
+- Parts wear on the car's real data. Customers describe what they feel, without a condition number
+- Insurance pays covered losses into the company account
+- With [[BCOS Redline Bank]], the rental fleet is part of the bank's rating
+
+## Next
+- [ ] [[Stage Rental Company]]
