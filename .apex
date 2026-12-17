@@ -874,6 +874,16 @@
       "locked": false
     },
     {
+      "relativePath": "ideas/Idea NPC Workers.md",
+      "boardX": 6950,
+      "boardY": 1783,
+      "categoryId": "d0000009",
+      "cardSize": "minimum",
+      "customWidth": 2029.2000000000025,
+      "customHeight": 1170.181818181818,
+      "locked": true
+    },
+    {
       "relativePath": "ideas/Idea Parts Shops.md",
       "boardX": 4645,
       "boardY": 3510,
@@ -892,6 +902,16 @@
       "customWidth": 640,
       "customHeight": 760,
       "locked": false
+    },
+    {
+      "relativePath": "NPC Garage Manager.md",
+      "boardX": 6945.709090909091,
+      "boardY": 2978.334275724276,
+      "categoryId": null,
+      "cardSize": "minimum",
+      "customWidth": 2028,
+      "customHeight": 830.6666666666665,
+      "locked": true
     }
   ],
   "imageCards": [],
