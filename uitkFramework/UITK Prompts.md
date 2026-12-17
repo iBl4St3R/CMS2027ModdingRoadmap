@@ -6,5 +6,6 @@ A queue of short messages.
 - Info, warning, error, custom texture, key icon
 - Priority, duration, cancel, clear
 - Icons stay correct after a save is loaded
+- Game-style look: black background, colors from the game HUD, thin accent lines, game key icons. The animated card stays
 
 ## Ideas

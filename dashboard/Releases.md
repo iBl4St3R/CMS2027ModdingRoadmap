@@ -5,11 +5,11 @@
 ## Next fixes
 - [[Simple Console]]: fix the flying script using the wrong car
 - [[Simple Console]]: fix mod registration (the other mods probably need this fix too)
-- [[UITK Framework]]: release the framework too. First make sure the cursor registration problem with [[BlastCoreOS]] is fixed
-- Add a MODDED label in the corner
 
 ## Released
 
+- **[[UITK Framework]]** 0.4.2 (2026-12-17) · [Nexus Mods](https://www.nexusmods.com/carmechanicsimulator2027/mods/5)
+  - Brings Unity 6 UI Toolkit to mods, making mod interfaces easier to build.
 - **[[OXL]]** 0.7.1 (2026-12-16) · [Nexus Mods](https://www.nexusmods.com/carmechanicsimulator2027/mods/7)
   - Used market on oxl.com with cars, engines, parts, tools and decor from private sellers.
 - **[[Car Rental Company]]** 1.1.1 (2026-12-16) · [Nexus Mods](https://www.nexusmods.com/carmechanicsimulator2027/mods/24)
@@ -24,8 +24,6 @@
   - In-game online casino and a late-game money sink.
 - **[[TheBucket]]** 2.1.0 (2026-12-02) · [Nexus Mods](https://www.nexusmods.com/carmechanicsimulator2027/mods/12)
   - Temporary demo mod with washing, painting, repairs and scrap salvage.
-- **[[UITK Framework]]** 0.4.1 (2026-11-28) · [Nexus Mods](https://www.nexusmods.com/carmechanicsimulator2027/mods/5)
-  - Brings Unity 6 UI Toolkit to mods, making mod interfaces easier to build.
 
 ## In development
 
