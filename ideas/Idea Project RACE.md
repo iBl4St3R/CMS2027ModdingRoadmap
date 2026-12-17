@@ -1,5 +1,3 @@
-# Project RACE
-
 <p align="center">
   <img src="idea-project-race.png" width="660" alt="">
 </p>

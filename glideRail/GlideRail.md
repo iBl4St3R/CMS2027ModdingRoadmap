@@ -1,4 +1,8 @@
-# GlideRail
+← Back to [[Releases]]
+
+<p align="center">
+  <img src="gr-banner.png" width="380" alt="">
+</p>
 
 <p align="center">
   <img src="banner-gliderail.png" width="380" alt="">

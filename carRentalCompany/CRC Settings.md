@@ -1,4 +1,5 @@
-# CRC Settings
+← Back to [[Car Rental Company]]
+
 <p align="center">
   <img src="crc-settings.png" width="380" alt="">
 </p>

@@ -1,4 +1,5 @@
-# IAC: Build for BlastCoreOS
+← Back to [[Now]]
+
 <p align="center">
   <img src="stage-3-iac-for-bcos.png" width="380" alt="">
 </p>
@@ -10,6 +11,6 @@
 - [ ] Car coloring
 - [ ] Set rust
 - [ ] Set dirt
-- See how to add rarity and tuning
+- [ ] See how to add rarity and tuning
 
 Next: [[Stage BlastCoreOS With IAC]]

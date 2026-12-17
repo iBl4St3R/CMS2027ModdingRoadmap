@@ -1,4 +1,4 @@
-# BCOS Redline Bank
+← Back to [[BlastCoreOS]]
 
 <p align="center">
   <img src="bcos-redline-bank.png" width="380" alt="">

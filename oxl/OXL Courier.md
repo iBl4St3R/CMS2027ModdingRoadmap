@@ -1,4 +1,5 @@
-# OXL Courier
+← Back to [[OXL]]
+
 Parts, tools, and decorations arrive in a parcel. Cars go to the parking lot.
 
 ## Done

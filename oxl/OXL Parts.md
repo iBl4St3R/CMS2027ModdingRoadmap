@@ -1,4 +1,5 @@
-# OXL Parts
+← Back to [[OXL]]
+
 Engines, car parts, tools, and garage decorations from the game catalog.
 
 ## Done

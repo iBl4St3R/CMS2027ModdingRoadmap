@@ -1,4 +1,4 @@
-# SC Agent Bridge
+← Back to [[Simple Console]]
 
 <p align="center">
   <img src="sc-agent-bridge.png" width="380" alt="">

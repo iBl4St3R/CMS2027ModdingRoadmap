@@ -1,4 +1,4 @@
-# BCOS Browser
+← Back to [[BlastCoreOS]]
 
 <p align="center">
   <img src="bcos-geargle.png" width="380" alt="">

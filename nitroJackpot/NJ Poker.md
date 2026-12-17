@@ -1,4 +1,5 @@
-# NJ Poker
+← Back to [[Nitro Jackpot]]
+
 <p align="center">
   <img src="nj-poker.png" width="380" alt="">
 </p>

@@ -1,4 +1,4 @@
-# SC Console
+← Back to [[Simple Console]]
 
 <p align="center">
   <img src="sc-console.png" width="380" alt="">

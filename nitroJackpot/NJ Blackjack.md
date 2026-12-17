@@ -1,4 +1,5 @@
-# NJ Blackjack
+← Back to [[Nitro Jackpot]]
+
 <p align="center">
   <img src="nj-blackjack.png" width="380" alt="">
 </p>

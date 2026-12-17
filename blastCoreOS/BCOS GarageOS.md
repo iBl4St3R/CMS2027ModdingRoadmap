@@ -1,4 +1,4 @@
-# BCOS GarageOS
+← Back to [[BlastCoreOS]]
 
 <p align="center">
   <img src="bcos-garageos.png" width="380" alt="">

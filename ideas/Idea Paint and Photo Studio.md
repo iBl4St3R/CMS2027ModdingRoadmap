@@ -1,5 +1,3 @@
-# Paint and Photo Studio
-
 <p align="center">
   <img src="idea-paint-photo-studio.png" width="660" alt="">
 </p>

@@ -1,4 +1,5 @@
-# The Bucket: Rarity mockup
+← Back to [[Now]]
+
 <p align="center">
   <img src="stage-8-the-bucket.png" width="380" alt="">
 </p>

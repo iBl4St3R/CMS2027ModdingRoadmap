@@ -1,4 +1,4 @@
-# BCOS AutoFreaks
+← Back to [[BlastCoreOS]]
 
 <p align="center">
   <img src="bcos-autofreaks.png" width="380" alt="">

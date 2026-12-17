@@ -1,4 +1,5 @@
-# Car Rental Company: Spawner
+← Back to [[Now]]
+
 <p align="center">
   <img src="stage-7-rental.png" width="380" alt="">
 </p>
@@ -10,6 +11,6 @@
 - [ ] Better logic
 - [ ] Better use of cars
 - [ ] Better economy
-- Use cars from IAC categories
+- [ ] Use cars from IAC categories
 
 Next: [[Stage The Bucket]]

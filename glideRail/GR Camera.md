@@ -1,4 +1,8 @@
-# GR Camera
+← Back to [[GlideRail]]
+
+<p align="center">
+  <img src="gr-camera.png" width="380" alt="">
+</p>
 
 Fly the camera, place keyframes, and play the path as one smooth shot.
 

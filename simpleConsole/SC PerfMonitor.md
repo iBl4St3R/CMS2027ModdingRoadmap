@@ -1,4 +1,4 @@
-# SC PerfMonitor
+← Back to [[Simple Console]]
 
 <p align="center">
   <img src="sc-perfmonitor.png" width="200" alt="">

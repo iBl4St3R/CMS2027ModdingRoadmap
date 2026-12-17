@@ -1,4 +1,4 @@
-# BCOS Calendar
+← Back to [[BlastCoreOS]]
 
 The in-game date and deliveries.
 

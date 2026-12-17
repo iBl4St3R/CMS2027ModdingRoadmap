@@ -2,7 +2,7 @@
   <img src="banner-next-up.png" width="520" alt="">
 </p>
 
-## Stage 3: [[stages/Stage IAC For BlastCoreOS]]]]
+## Stage 3: [[Stage IAC For BlastCoreOS]]
 
 Finish everything in [[Import Any Car]], including a panel for creating tints and setting car categories and economy.
 
@@ -14,7 +14,7 @@ Finish everything in [[Import Any Car]], including a panel for creating tints an
 
 ---
 
-## Stage 4: [[stages/Stage BlastCoreOS With IAC]]
+## Stage 4: [[Stage BlastCoreOS With IAC]]
 
 Starts only when Stage 3 is fully done. The focus moves to developing [[BlastCoreOS]] and checking whether a rarity system and part tuning can be plugged into it.
 

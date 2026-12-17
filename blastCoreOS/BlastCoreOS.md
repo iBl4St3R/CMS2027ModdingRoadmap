@@ -1,4 +1,4 @@
-# BlastCoreOS
+← Back to [[Releases]]
 
 <p align="center">
   <img src="banner-blastcoreos.png" width="380" alt="">

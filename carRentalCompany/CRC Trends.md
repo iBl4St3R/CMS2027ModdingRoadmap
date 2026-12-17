@@ -1,4 +1,5 @@
-# CRC Trends
+← Back to [[Car Rental Company]]
+
 Demand changes every Monday for each kind of rental.
 
 ## Done

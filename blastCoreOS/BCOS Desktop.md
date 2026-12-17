@@ -1,4 +1,4 @@
-# BCOS Desktop
+← Back to [[BlastCoreOS]]
 
 <p align="center">
   <img src="bcos-desktop.png" width="380" alt="">

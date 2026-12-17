@@ -1,4 +1,5 @@
-# NJ Reels
+← Back to [[Nitro Jackpot]]
+
 <p align="center">
   <img src="nj-reels.png" width="380" alt="">
 </p>

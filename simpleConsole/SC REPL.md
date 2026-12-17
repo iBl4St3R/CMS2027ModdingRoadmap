@@ -1,4 +1,4 @@
-# SC REPL
+← Back to [[Simple Console]]
 
 <p align="center">
   <img src="sc-repl.png" width="380" alt="">

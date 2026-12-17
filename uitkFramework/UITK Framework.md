@@ -1,4 +1,4 @@
-# UITK Framework
+← Back to [[Releases]]
 
 <p align="center">
   <img src="uitk-framework.png" width="380" alt="">
@@ -15,7 +15,6 @@ Exposes the Unity 6 UI Toolkit to every mod. It makes building mod interfaces mu
 - [[UITK Panels]]
 - [[UITK Controls]]
 - [[UITK Styles]]
-
 - [[UITK Prompts]]
 - [[UITK Shortcuts]]
 - [[UITK World Space]]
@@ -25,4 +24,4 @@ Exposes the Unity 6 UI Toolkit to every mod. It makes building mod interfaces mu
 - [ ] End demo support when the full game ships
 
 ## Ideas
-Rework the shortcut and prompt UI so it looks like the one in the game
+- [ ] Rework the shortcut and prompt UI so it looks like the one in the game

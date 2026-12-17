@@ -1,5 +1,3 @@
-# Merry Christmas
-
 <p align="center">
   <img src="christmass.png" width="660" alt="">
 </p>

@@ -1,4 +1,4 @@
-# BCOS Media Player
+← Back to [[BlastCoreOS]]
 
 Music and video on the desktop.
 

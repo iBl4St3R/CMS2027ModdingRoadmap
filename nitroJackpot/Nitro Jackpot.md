@@ -1,4 +1,5 @@
-# Nitro Jackpot
+← Back to [[Releases]]
+
 <p align="center">
   <img src="nj-banner.png" width="380" alt="">
 </p>

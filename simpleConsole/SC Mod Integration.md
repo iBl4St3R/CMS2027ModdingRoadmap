@@ -1,4 +1,4 @@
-# SC Mod Integration
+← Back to [[Simple Console]]
 
 <p align="center">
   <img src="sc-mods-panel.png" width="380" alt="">

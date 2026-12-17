@@ -1,4 +1,5 @@
-# NJ Roulette
+← Back to [[Nitro Jackpot]]
+
 European roulette, single zero.
 
 ## Done

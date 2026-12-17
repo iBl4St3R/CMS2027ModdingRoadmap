@@ -1,4 +1,4 @@
-# Simple Console
+← Back to [[Releases]]
 
 <p align="center">
   <img src="banner-simpleconsole.png" width="380" alt="">
@@ -14,7 +14,6 @@ A developer console for modding. Made for debugging and writing mods, not for pl
 - [[SC Console]]
 - [[SC REPL]]
 - [[SC PerfMonitor]]
-
 - [[SC Agent Bridge]]
 - [[SC Mod Integration]]
 

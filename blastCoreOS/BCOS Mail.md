@@ -1,4 +1,4 @@
-# BCOS Mail
+← Back to [[BlastCoreOS]]
 
 Mail from the bank and from other mods.
 

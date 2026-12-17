@@ -5,8 +5,8 @@
 ## Next fixes
 - [[Simple Console]]: fix the flying script using the wrong car
 - [[Simple Console]]: fix mod registration (the other mods probably need this fix too)
-- [[uitkFramework/UITK Framework]]]] wypuscic tez frameworka - upewnioc sie ze problem jest rozwiazany z blascorem i rejestracja kursora
-- dodac napis w rogu MODED
+- [[UITK Framework]]: release the framework too. First make sure the cursor registration problem with [[BlastCoreOS]] is fixed
+- Add a MODDED label in the corner
 
 ## Released
 

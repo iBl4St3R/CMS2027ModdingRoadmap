@@ -1,4 +1,4 @@
-# GR Share
+← Back to [[GlideRail]]
 
 Hand a camera path to someone else, or keep it as a file.
 

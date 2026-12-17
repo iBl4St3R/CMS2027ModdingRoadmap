@@ -1,4 +1,4 @@
-# GR Render
+← Back to [[GlideRail]]
 
 Slow playback at a fixed frame rate for recording, and a frozen time of day.
 

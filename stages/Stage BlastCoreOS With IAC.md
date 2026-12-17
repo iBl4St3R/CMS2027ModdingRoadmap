@@ -1,4 +1,5 @@
-# BlastCoreOS: Expand with IAC
+← Back to [[Now]]
+
 <p align="center">
   <img src="stage-4-bcos-with-iac.png" width="380" alt="">
 </p>
@@ -11,6 +12,6 @@
 - [ ] Remove what is not needed
 - [ ] Add a rarity system
 - [ ] Add missing things the demo text already mentions, where the game files are available
-- Expand the garageOS panel: rarity and tuning
+- [ ] Expand the [[BCOS GarageOS]] panel: rarity and tuning
 
 Next: [[Stage OXL]]

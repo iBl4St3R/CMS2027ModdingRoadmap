@@ -1,5 +1,3 @@
-# Premium Car Rental Service
-
 <p align="center">
   <img src="idea-premium-rental.png" width="660" alt="">
 </p>
