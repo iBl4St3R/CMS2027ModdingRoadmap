@@ -4,6 +4,7 @@
   "lastView": "board",
   "lastZoom": 0.5,
   "themeOverride": "system",
+  "startCard": "dashboard/Now.md",
   "categories": [
     {
       "id": "d0000001",
@@ -744,8 +745,8 @@
     },
     {
       "relativePath": "Merry Christmas.md",
-      "boardX": 5288.376470588235,
-      "boardY": 391.3176470588236,
+      "boardX": 559.0431372549015,
+      "boardY": 2273.98431372549,
       "categoryId": null,
       "cardSize": "minimum",
       "customWidth": 700,
@@ -841,6 +842,36 @@
       "customWidth": 420,
       "customHeight": 460,
       "locked": true
+    },
+    {
+      "relativePath": "ideas/Idea Spawn Any Car.md",
+      "boardX": 5418,
+      "boardY": 3090,
+      "categoryId": "d0000009",
+      "cardSize": "minimum",
+      "customWidth": 700,
+      "customHeight": 680,
+      "locked": false
+    },
+    {
+      "relativePath": "ideas/Idea Parts Shops.md",
+      "boardX": 4645,
+      "boardY": 3510,
+      "categoryId": "d0000009",
+      "cardSize": "minimum",
+      "customWidth": 700,
+      "customHeight": 680,
+      "locked": false
+    },
+    {
+      "relativePath": "Made with Apex.md",
+      "boardX": 192.5714285714286,
+      "boardY": 1319.0476190476193,
+      "categoryId": null,
+      "cardSize": "minimum",
+      "customWidth": 640,
+      "customHeight": 760,
+      "locked": false
     }
   ],
   "imageCards": [],
@@ -968,8 +999,8 @@
     {
       "id": "a1000009",
       "text": "OXL",
-      "boardX": 3900,
-      "boardY": 4320,
+      "boardX": 3932,
+      "boardY": 4302.4,
       "locked": false,
       "fontFamily": "Arial",
       "fontSize": 40,
