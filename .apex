@@ -745,8 +745,8 @@
     },
     {
       "relativePath": "Merry Christmas.md",
-      "boardX": 779.8431372549014,
-      "boardY": 1451.5843137254903,
+      "boardX": 5056.6431372549005,
+      "boardY": 110.78431372549016,
       "categoryId": null,
       "cardSize": "minimum",
       "customWidth": 700,
@@ -895,8 +895,8 @@
     },
     {
       "relativePath": "Made with Apex.md",
-      "boardX": 277.3714285714285,
-      "boardY": 2853.447619047619,
+      "boardX": 5928.800000000001,
+      "boardY": 128,
       "categoryId": null,
       "cardSize": "minimum",
       "customWidth": 640,
@@ -915,16 +915,87 @@
     },
     {
       "relativePath": "Project History.md",
-      "boardX": 73.69572649572649,
-      "boardY": 1128.932055722056,
+      "boardX": 14.267155067155045,
+      "boardY": 1094.6463414363418,
       "categoryId": null,
       "cardSize": "minimum",
       "customWidth": 640,
       "customHeight": 1280,
       "locked": true
+    },
+    {
+      "relativePath": "eParts/EParts.md",
+      "boardX": 847.2496392496396,
+      "boardY": 1793.6138528138526,
+      "categoryId": "d0000006",
+      "cardSize": "minimum",
+      "customWidth": 640,
+      "customHeight": 661.6000000000004,
+      "locked": true
     }
   ],
-  "imageCards": [],
+  "imageCards": [
+    {
+      "id": "e9a1c301",
+      "relativePath": ".images/eparts-home.png",
+      "boardX": 824,
+      "boardY": 1381.3714285714284,
+      "categoryId": null,
+      "locked": true,
+      "customWidth": 640,
+      "customHeight": 360
+    },
+    {
+      "id": "e9a1c302",
+      "relativePath": ".images/eparts-shopping-list.png",
+      "boardX": 173.33333333333314,
+      "boardY": 2522.666666666667,
+      "categoryId": null,
+      "locked": true,
+      "customWidth": 640,
+      "customHeight": 360
+    },
+    {
+      "id": "e9a1c303",
+      "relativePath": ".images/eparts-griphouse.png",
+      "boardX": 884.9523809523808,
+      "boardY": 2525.333333333333,
+      "categoryId": null,
+      "locked": true,
+      "customWidth": 640,
+      "customHeight": 360
+    },
+    {
+      "id": "e9a1c304",
+      "relativePath": ".images/eparts-crateworks.png",
+      "boardX": 170.66666666666652,
+      "boardY": 3356,
+      "categoryId": null,
+      "locked": true,
+      "customWidth": 640,
+      "customHeight": 360
+    },
+    {
+      "id": "e9a1c305",
+      "relativePath": ".images/eparts-boltbonus.png",
+      "boardX": 172,
+      "boardY": 2949.333333333333,
+      "categoryId": null,
+      "locked": true,
+      "customWidth": 640,
+      "customHeight": 360
+    },
+    {
+      "id": "e9a1c306",
+      "relativePath": ".images/eparts-bulkport.png",
+      "boardX": 160,
+      "boardY": 3749.3333333333335,
+      "categoryId": null,
+      "locked": true,
+      "customWidth": 640,
+      "customHeight": 360
+    }
+  ],
   "titleCards": [
     {
       "id": "a1000001",
@@ -1455,6 +1526,28 @@
       "targetRef": "nitroJackpot/Nitro Jackpot.md",
       "bendX": -72,
       "bendY": 57.600000000000364,
+      "lineColor": "#CBA6F7",
+      "lineThickness": 1.5
+    },
+    {
+      "id": "17611202",
+      "sourceType": "note",
+      "sourceRef": "uitkFramework/UITK Framework.md",
+      "targetType": "note",
+      "targetRef": "eParts/EParts.md",
+      "bendX": 0,
+      "bendY": 0,
+      "lineColor": "#CBA6F7",
+      "lineThickness": 1.5
+    },
+    {
+      "id": "58652da4",
+      "sourceType": "note",
+      "sourceRef": "blastCoreOS/BlastCoreOS.md",
+      "targetType": "note",
+      "targetRef": "eParts/EParts.md",
+      "bendX": 0,
+      "bendY": 0,
       "lineColor": "#CBA6F7",
       "lineThickness": 1.5
     }
