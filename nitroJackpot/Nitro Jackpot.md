@@ -24,6 +24,8 @@ A casino at nitrojackpot.com in [[BCOS Browser]]. A money sink for the late game
 - The bet and its result are saved before the animation. Closing the page does not undo the bet or lose the win
 - Chips, prizes, stats, and settings are stored separately for each save
 - Simple Console: `nj_status`, `nj_luck`. Test cheats `nj_chips` and `nj_win_car` are marked on the command list
+- Prize values follow the current car prices. With [[Import Any Car]], prize cars are delivered faster, also when the parking lot is full
+- Polish translation and self tests (`runtests nitrojackpot`)
 
 ## Next
-- [ ] [[Stage Nitro Jackpot]]
+- [ ] [[Stage Mod Polish]]

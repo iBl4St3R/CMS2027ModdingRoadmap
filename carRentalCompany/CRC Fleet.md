@@ -16,5 +16,6 @@ Cars parked on the garage lot can join the company on carrental.com.
 - Bring to the garage sends the car back to the parking lot. A car that will not drive arrives on a flatbed
 - Paste a photo, take a new one, or remove the car from the fleet
 - The home page shows the company account, spaces on the lot, how many rental cars are out, and the rating
+- With [[Import Any Car]], supercars, classics, race and special cars cannot join the company. Cars already in the fleet stay
 
 ## Ideas

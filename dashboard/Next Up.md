@@ -2,23 +2,26 @@
   <img src="banner-next-up.png" width="520" alt="">
 </p>
 
-## Stage 3: [[Stage IAC For BlastCoreOS]]
+## Stage 3: [[Stage OXL Trading]]
 
-Finish everything in [[Import Any Car]], including a panel for creating tints and setting car categories and economy.
-
-- Tools for building sites on [[BlastCoreOS]]
-- Car tints
-- Rust and dust
-- Car categories
-- Car economy
+Work out how trading with a seller should feel, and balance it.
 
 ---
 
-## Stage 4: [[Stage BlastCoreOS With IAC]]
+## Stage 4: [[Stage Classic Cars]]
 
-Starts only when Stage 3 is fully done. The focus moves to developing [[BlastCoreOS]] and checking whether a rarity system and part tuning can be plugged into it.
+More ways to get classic cars and the parts for them.
 
-- Read data from [[Import Any Car]]
-- Improve the [[BCOS AutoFreaks]] wiki
-- Try adding a rarity system
-- Try adding part tuning
+> A classic should be hard to restore and give a lot of satisfaction. The mods must not spoil that.
+
+---
+
+## Stage 5: [[Stage Premium Rental]]
+
+Maybe: a premium rental that works like a trophy case for the classics you restored.
+
+---
+
+## All the time: [[Stage Mod Polish]]
+
+Fixes and small improvements for the other mods.

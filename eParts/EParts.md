@@ -9,6 +9,7 @@ Five online shops with new car parts in the BlastCoreOS browser. They all run on
 - **CrateWorks** (crateworks.com): engines and engine parts, like a paper catalog. A ready engine or a kit with all its parts. 8% off from 10 and 15% off from 20 of the same part. How busy the workshop is decides the build price and the wait. Settings: Creative or Easy, Medium, Hard
 - **BoltBonus** (boltbonus.com): a members club. Points (Bronze 3%, Silver 5%, Gold 8%) pay for part of the next order
 - **BulkPort** (bulkport.com): bulk import by the carton. One order is one container, by ship (7-14 days, the biggest savings) or by plane (4-7 days, up to 4 cartons). Four shipment stages with pictures
+- **Liberty Motor Office** (libertymotor.gov): license plates with your own number
 
 ## Done
 - One backend: catalog, prices, carts, orders and delivery, saved for each save slot
@@ -23,5 +24,4 @@ Five online shops with new car parts in the BlastCoreOS browser. They all run on
 ## Next
 - [ ] Balance the five shops after playing (prices, discounts, points, delivery times)
 - [ ] CrateWorks: a quantity field in the order
-- [ ] A license plates site (the concept is ready)
-- [ ] Release on Nexus and GitHub
+

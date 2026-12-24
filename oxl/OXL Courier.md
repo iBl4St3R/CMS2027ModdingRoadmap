@@ -1,6 +1,6 @@
 ← Back to [[OXL]]
 
-Parts, tools, and decorations arrive in a parcel. Cars go to the parking lot.
+Parts, tools, and decorations arrive in a parcel. Cars are picked up from the seller with the OXL tow truck.
 
 ## Done
 - Delivery the next game day or the day after, at the delivery hour, or immediately from Settings

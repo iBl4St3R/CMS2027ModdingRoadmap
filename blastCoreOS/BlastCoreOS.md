@@ -24,7 +24,9 @@ The operating system on the workshop computers, and the base of an abstract worl
 - Desktop, windows, web browser, Geargle search
 - GarageOS: inventory management and quick item moves
 - AutoFreaks wiki, Redline Bank, mail, calendar, media player
+- Tools for mod authors: shopping list, mail tables, translated mails and silent bank payments
+- Polish translation and self tests (`runtests BlastCoreOS`)
 
 ## Next
 - [ ] New apps and sites
-- [ ] [[Stage BlastCoreOS With IAC]]
+- [ ] [[Stage Mod Polish]]

@@ -4,10 +4,13 @@
   <img src="tb-repair-table.png" width="380" alt="">
 </p>
 
-Repair Table minigame. Scrap pays for the inspection.
+A machine that repairs parts in a queue.
 
 ## Done
-- Repair and Perks cards, scrap counter, level, and perk points
-- Inspection bar with Perfect, Good, and Miss, repair chance, and XP
+- Repairs parts in a queue, also when the window is closed. Finished parts wait in the storage box
+- Upgrades: faster work and more parts at once
+- The repair cost depends on the class of the part
+- Queues, machine levels and scrap are saved with the game
+- Perks and the minigame were removed in 3.0.0. Queues and upgrades replace them
 
 ## Ideas

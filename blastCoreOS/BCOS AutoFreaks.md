@@ -11,5 +11,7 @@ A wiki of cars and parts on autofreaks.org, read from the current game files.
 - What fits which car, what is inside each engine, where to buy, and prices
 - Add to shopping list and Find in GarageOS from the part page
 - Part names in the game language. The index rebuilds after a game update
+- Names, pictures and prices for tuned parts, on a blue background
+- With [[Import Any Car]] tint maps, cars show in any factory color
 
 ## Ideas

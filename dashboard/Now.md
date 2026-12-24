@@ -2,32 +2,27 @@
   <img src="banner-now.png" width="600" alt="">
 </p>
 
-**Stage 2 of 8:** [[Stage IAC Bugfixing]]
+**Stage 2 of 5:** [[Stage Seller Talks]]
 
-> **Goal:** bring every imported car to a minimum playable state.
+> **Goal:** make buying a used car on [[OXL]] a real conversation.
 
-Every car should work without causing problems. It should drive reasonably normally, show all its parts, have those parts available in shops, and let you take its engine apart and put it back together without errors or crashes.
+The big release is out: all mods are updated and work together. Now the focus moves to [[OXL]].
 
-## Driving and stability
-- Cars drive reasonably normally
-- No errors or crashes
+## What I am working on
+- Better dialogues with sellers: ask about the car, listen to the answer, catch a lie
+- Checking the car at the seller with the tools from the game
+- Using what you found to get a better price
 
-## Parts and engines
-- All part models are present and visible
-- Visual parts display correctly
-- Bolts are in place and work
-- Engines can be fully disassembled and reassembled
-- Parts are available in shops
+## Being designed
+- How trading with a seller should work: [[Stage OXL Trading]]
 
-## Looks and interior
-- Textures
-- Gauge dials
-- Interior radio
+## On the side
+- Small polish for the other mods: [[Stage Mod Polish]]
 
 ---
 
-**Long term:** every mod gets at least a basic check.
+**Where it all leads:** classic cars that are hard to restore and very satisfying to finish.
 
-**Previous:** [[Stage IAC Importer Ready]] (done)
+**Previous:** [[Stage Big Release]] (done)
 
-**Next:** [[Stage IAC For BlastCoreOS]]
+**Next:** [[Stage OXL Trading]]

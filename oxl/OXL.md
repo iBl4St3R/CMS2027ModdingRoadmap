@@ -20,9 +20,11 @@ A used-goods market in [[BCOS Browser]] at oxl.com. Private sellers list cars, e
 ## Done
 - Listings built from the current game data, a separate market for each save
 - Every payment goes through [[BCOS Redline Bank]]
-- Optional CarPhotos BASE v2. Without it, a car shows the in-game photo with a STOCK PHOTO badge
+- An OXL tow truck: arrange a meeting, drive to the seller and pay there. You need it to buy cars
+- Polish translation and self tests (`runtests CMS2026_OXL`)
 - Simple Console: `oxl_status`, `oxl_items`, `oxl_market`, `oxl_parcels`, `oxl_end_all`, `oxl_logs`, `oxl_difficulty`. Developer commands and cheats are marked on the list
 
 ## Next
-- [ ] A red NEW badge on listings that have not been on screen yet
-- [ ] [[Stage OXL]]
+- [ ] [[Stage Seller Talks]]
+- [ ] [[Stage OXL Trading]]
+- [ ] [[Stage Classic Cars]]

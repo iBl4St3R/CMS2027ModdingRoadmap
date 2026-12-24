@@ -4,9 +4,12 @@
 
 > Like [[Car Rental Company]], but for classics and supercars.
 
-**Status:** Idea
+**Status:** Idea, maybe after the classic cars stage. See [[Stage Premium Rental]]
 
 ## Ideas
+
+### Trophy case
+- More a trophy case for the player's achievements than a business
 
 ### Cars
 - The game already has lots of classic cars, so this should not be a problem

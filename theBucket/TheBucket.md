@@ -22,9 +22,13 @@ Fills in missing game features in a minimal way. The mod will be removed when th
 - [[TB Shopping List]]
 
 ## Done
-- Scrap Salvage, Repair Table with a minigame and perks
+- Scrap Salvage
+- Five more working machines: Repair Table, Body Repair Tool, Upgrade Table, Parts Washer and Brake Lathe
+- Machine queues that also work when the window is closed, and upgrades for faster work and more parts at once
+- Difficulty tab: how good a repaired part can be
+- Polish translation and self tests (`runtests thebucket`)
 - Bulk shopping list, washing and painting, Body Shop unlock
 
 ## Next
-- [ ] [[Stage The Bucket]]
+- [ ] [[Stage Mod Polish]]
 - [ ] When the full game comes out, remove this mod and move parts that are still useful into other mods or into a new one

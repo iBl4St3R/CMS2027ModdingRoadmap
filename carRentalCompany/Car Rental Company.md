@@ -26,6 +26,9 @@ The carrental.com site in [[BCOS Browser]]. The player rents out cars from the g
 - Parts wear on the car's real data. Customers describe what they feel, without a condition number
 - Insurance pays covered losses into the company account
 - With [[BCOS Redline Bank]], the rental fleet is part of the bank's rating
+- Rates, insurance and payouts follow the current value of the car
+- Polish translation and self tests (`runtests carrentalcompany`)
 
 ## Next
-- [ ] [[Stage Rental Company]]
+- [ ] [[Stage Mod Polish]]
+- [ ] [[Stage Premium Rental]]

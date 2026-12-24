@@ -10,5 +10,8 @@ An in-game console opened with F7.
 - Commands for money, EXP, time, teleports, cars, and objects
 - Tab autocomplete, command history, click to copy
 - Unity log capture, a configuration panel
+- `language`: mods that support it follow the language of the game
+- `runtests`: checks your mods and tells you how to fix what does not work
+- Short, grouped `help`
 
 ## Ideas

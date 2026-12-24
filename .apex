@@ -74,19 +74,19 @@
       "locked": true
     },
     {
-      "relativePath": "stages/Stage IAC Importer Ready.md",
-      "boardX": 1340,
-      "boardY": 240,
+      "relativePath": "stages/Stage Big Release.md",
+      "boardX": 1359.4285714285709,
+      "boardY": 239.9999999999999,
       "categoryId": "d0000001",
       "cardSize": "minimum",
       "customWidth": 420,
       "customHeight": 540,
-      "locked": true
+      "locked": false
     },
     {
-      "relativePath": "stages/Stage IAC Bugfixing.md",
-      "boardX": 1835.6363636363642,
-      "boardY": 241.45454545454527,
+      "relativePath": "stages/Stage Seller Talks.md",
+      "boardX": 1840,
+      "boardY": 240,
       "categoryId": "d0000002",
       "cardSize": "minimum",
       "customWidth": 420,
@@ -94,9 +94,9 @@
       "locked": true
     },
     {
-      "relativePath": "stages/Stage IAC For BlastCoreOS.md",
-      "boardX": 2345,
-      "boardY": 232.99999999999997,
+      "relativePath": "stages/Stage OXL Trading.md",
+      "boardX": 2340,
+      "boardY": 240,
       "categoryId": "d0000003",
       "cardSize": "minimum",
       "customWidth": 420,
@@ -104,7 +104,7 @@
       "locked": true
     },
     {
-      "relativePath": "stages/Stage BlastCoreOS With IAC.md",
+      "relativePath": "stages/Stage Classic Cars.md",
       "boardX": 2840,
       "boardY": 240,
       "categoryId": "d0000003",
@@ -114,18 +114,8 @@
       "locked": true
     },
     {
-      "relativePath": "stages/Stage OXL.md",
-      "boardX": 2843.3333333333335,
-      "boardY": 847.3333333333333,
-      "categoryId": "d0000003",
-      "cardSize": "minimum",
-      "customWidth": 420,
-      "customHeight": 540,
-      "locked": true
-    },
-    {
-      "relativePath": "stages/Stage Nitro Jackpot.md",
-      "boardX": 2340,
+      "relativePath": "stages/Stage Premium Rental.md",
+      "boardX": 2840,
       "boardY": 840,
       "categoryId": "d0000003",
       "cardSize": "minimum",
@@ -134,23 +124,13 @@
       "locked": true
     },
     {
-      "relativePath": "stages/Stage Rental Company.md",
-      "boardX": 1840,
-      "boardY": 840,
-      "categoryId": "d0000003",
+      "relativePath": "stages/Stage Mod Polish.md",
+      "boardX": 1820,
+      "boardY": 818.5714285714286,
+      "categoryId": "d0000002",
       "cardSize": "minimum",
-      "customWidth": 420,
-      "customHeight": 540,
-      "locked": true
-    },
-    {
-      "relativePath": "stages/Stage The Bucket.md",
-      "boardX": 1332,
-      "boardY": 840,
-      "categoryId": "d0000003",
-      "cardSize": "minimum",
-      "customWidth": 420,
-      "customHeight": 540,
+      "customWidth": 484.2285714285715,
+      "customHeight": 555.9999999999999,
       "locked": true
     },
     {
@@ -884,16 +864,6 @@
       "locked": true
     },
     {
-      "relativePath": "ideas/Idea Parts Shops.md",
-      "boardX": 4645,
-      "boardY": 3510,
-      "categoryId": "d0000009",
-      "cardSize": "minimum",
-      "customWidth": 700,
-      "customHeight": 680,
-      "locked": true
-    },
-    {
       "relativePath": "Made with Apex.md",
       "boardX": 5928.800000000001,
       "boardY": 128,
@@ -1014,7 +984,7 @@
     },
     {
       "id": "a100000f",
-      "text": "NOW: IAC BUGFIXING",
+      "text": "NOW: OXL SELLER TALKS",
       "boardX": 40,
       "boardY": 150,
       "locked": true,
@@ -1029,7 +999,7 @@
     },
     {
       "id": "a1000010",
-      "text": "STAGE 2",
+      "text": "THE ROAD AHEAD",
       "boardX": 1340,
       "boardY": 150,
       "locked": false,
@@ -1257,9 +1227,9 @@
     {
       "id": "b1000010",
       "sourceType": "note",
-      "sourceRef": "stages/Stage IAC Importer Ready.md",
+      "sourceRef": "stages/Stage Big Release.md",
       "targetType": "note",
-      "targetRef": "stages/Stage IAC Bugfixing.md",
+      "targetRef": "stages/Stage Seller Talks.md",
       "bendX": 0,
       "bendY": 0,
       "lineColor": "#1D9E75",
@@ -1268,9 +1238,9 @@
     {
       "id": "b1000011",
       "sourceType": "note",
-      "sourceRef": "stages/Stage IAC Bugfixing.md",
+      "sourceRef": "stages/Stage Seller Talks.md",
       "targetType": "note",
-      "targetRef": "stages/Stage IAC For BlastCoreOS.md",
+      "targetRef": "stages/Stage OXL Trading.md",
       "bendX": 0,
       "bendY": 0,
       "lineColor": "#D97706",
@@ -1279,9 +1249,9 @@
     {
       "id": "b1000012",
       "sourceType": "note",
-      "sourceRef": "stages/Stage IAC For BlastCoreOS.md",
+      "sourceRef": "stages/Stage OXL Trading.md",
       "targetType": "note",
-      "targetRef": "stages/Stage BlastCoreOS With IAC.md",
+      "targetRef": "stages/Stage Classic Cars.md",
       "bendX": 0,
       "bendY": 0,
       "lineColor": "#89B4FA",
@@ -1290,42 +1260,9 @@
     {
       "id": "b1000013",
       "sourceType": "note",
-      "sourceRef": "stages/Stage BlastCoreOS With IAC.md",
+      "sourceRef": "stages/Stage Classic Cars.md",
       "targetType": "note",
-      "targetRef": "stages/Stage OXL.md",
-      "bendX": 0,
-      "bendY": 0,
-      "lineColor": "#89B4FA",
-      "lineThickness": 4
-    },
-    {
-      "id": "b1000014",
-      "sourceType": "note",
-      "sourceRef": "stages/Stage OXL.md",
-      "targetType": "note",
-      "targetRef": "stages/Stage Nitro Jackpot.md",
-      "bendX": 0,
-      "bendY": 0,
-      "lineColor": "#89B4FA",
-      "lineThickness": 4
-    },
-    {
-      "id": "b1000015",
-      "sourceType": "note",
-      "sourceRef": "stages/Stage Nitro Jackpot.md",
-      "targetType": "note",
-      "targetRef": "stages/Stage Rental Company.md",
-      "bendX": 0,
-      "bendY": 0,
-      "lineColor": "#89B4FA",
-      "lineThickness": 4
-    },
-    {
-      "id": "b1000016",
-      "sourceType": "note",
-      "sourceRef": "stages/Stage Rental Company.md",
-      "targetType": "note",
-      "targetRef": "stages/Stage The Bucket.md",
+      "targetRef": "stages/Stage Premium Rental.md",
       "bendX": 0,
       "bendY": 0,
       "lineColor": "#89B4FA",

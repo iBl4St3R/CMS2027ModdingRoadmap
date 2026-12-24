@@ -14,5 +14,7 @@ Every part from the inventory and the warehouse, in one window.
 - Search, category icons, and sorting by name, condition, or price
 - Shopping lists send to the in-game shop list and import from it
 - Engines, shock absorbers, and wheels shown as groups
+- Quality stars, sorting by quality, and a blue background for tuned parts
+- Storages refresh when you come back to the computer
 
 ## Ideas
