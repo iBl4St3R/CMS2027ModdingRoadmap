@@ -5,6 +5,7 @@
 Newest entries are at the top.
 
 ## December 2026
+- **Dec 24** · Big release of all mods at once: [[Simple Console]] 1.6.0, [[UITK Framework]] 0.5.0, [[BlastCoreOS]] 0.3.0, [[Import Any Car]] 1.2.0, [[OXL]] 0.8.0, [[Car Rental Company]] 1.2.0, [[Nitro Jackpot]] 1.1.0, [[TheBucket]] 3.0.0 and the first release of EParts 0.1.0
 - **Dec 20** · I went full dark: my GitHub repos are hidden because of "reasons". If you want the source code for something, just ask
 - **Dec 20** · [[Import Any Car]] 1.1.5: bug fixes
 - **Dec 18** · [[Import Any Car]] 1.1.4: engine swaps from CMS 2021, correct suspension and 4x4 drivetrains

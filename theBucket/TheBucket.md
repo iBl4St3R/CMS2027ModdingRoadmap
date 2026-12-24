@@ -8,8 +8,8 @@
   <img src="tb-bucket.png" width="220" alt="">
 </p>
 
-**Status:** Temporary (demo) · **Version:** 2.1.0 · **Updated:** 2026-12-02
-**Requires:** [[UITK Framework]] 0.4.1+
+**Status:** Temporary (demo) · **Version:** 3.0.0 · **Updated:** 2026-12-24
+**Requires:** [[UITK Framework]] 0.5.0+
 **Optional:** [[Simple Console]]
 
 Fills in missing game features in a minimal way. The mod will be removed when the full game comes out. Parts that are still useful then will move to other mods or into a new mod.

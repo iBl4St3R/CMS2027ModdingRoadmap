@@ -1,5 +1,5 @@
-**Status:** Polishing, not released yet · **Version:** 0.1.0 · **Updated:** 2026-12-20
-**Requires:** BlastCoreOS (newer than 0.2.3), UITK Framework
+**Status:** Released · **Version:** 0.1.0 · **Updated:** 2026-12-24
+**Requires:** BlastCoreOS 0.3.0+, UITK Framework 0.5.0+
 
 Five online shops with new car parts in the BlastCoreOS browser. They all run on one shop engine, but each one has its own look and its own strategy, so the player compares prices and picks a favorite. New parts only, no used or tuning parts.
 

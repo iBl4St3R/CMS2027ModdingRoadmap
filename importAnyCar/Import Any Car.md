@@ -4,9 +4,9 @@
   <img src="iac-banner.png" width="380" alt="">
 </p>
 
-**Status:** In development
+**Status:** Released · **Version:** 1.2.0 · **Updated:** 2026-12-24
 
-**Requires:** [[UITK Framework]]
+**Requires:** [[UITK Framework]] 0.5.0+
 
 **Optional:** [[Simple Console]]
 

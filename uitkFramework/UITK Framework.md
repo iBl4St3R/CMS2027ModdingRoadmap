@@ -4,7 +4,7 @@
   <img src="uitk-framework.png" width="380" alt="">
 </p>
 
-**Status:** Released · **Version:** 0.4.2 · **Updated:** 2026-12-17
+**Status:** Released · **Version:** 0.5.0 · **Updated:** 2026-12-24
 **Requires:** MelonLoader 0.7.2+
 **Optional:** [[Simple Console]]
 

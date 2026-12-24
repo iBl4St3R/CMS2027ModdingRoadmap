@@ -4,8 +4,8 @@
   <img src="crc-logo.png" width="380" alt="">
 </p>
 
-**Status:** Released · **Version:** 1.1.1 · **Updated:** 2026-12-16
-**Requires:** [[BlastCoreOS]] 0.2.2+, [[UITK Framework]] 0.4.1+
+**Status:** Released · **Version:** 1.2.0 · **Updated:** 2026-12-24
+**Requires:** [[BlastCoreOS]] 0.3.0+, [[UITK Framework]] 0.5.0+
 **Optional:** [[Simple Console]]
 
 The carrental.com site in [[BCOS Browser]]. The player rents out cars from the garage, and those same cars come back with real part wear.

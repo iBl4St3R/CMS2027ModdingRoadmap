@@ -4,8 +4,8 @@
   <img src="oxl-banner.png" width="380" alt="">
 </p>
 
-**Status:** Released · **Version:** 0.7.1 · **Updated:** 2026-12-16
-**Requires:** [[BlastCoreOS]] 0.2.1+ (0.2.2 recommended), [[UITK Framework]] 0.4.0+
+**Status:** Released · **Version:** 0.8.0 · **Updated:** 2026-12-24
+**Requires:** [[BlastCoreOS]] 0.3.0+, [[UITK Framework]] 0.5.0+
 **Optional:** [[Simple Console]]
 
 A used-goods market in [[BCOS Browser]] at oxl.com. Private sellers list cars, engines, parts, tools, and decorations. The description is part of the deal.

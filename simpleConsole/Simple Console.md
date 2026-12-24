@@ -4,7 +4,7 @@
   <img src="banner-simpleconsole.png" width="380" alt="">
 </p>
 
-**Status:** Feature complete · **Version:** 1.5.0 · **Updated:** 2026-12-12
+**Status:** Feature complete · **Version:** 1.6.0 · **Updated:** 2026-12-24
 **Requires:** MelonLoader 0.7.2+
 **Optional:** [[UITK Framework]] 0.3.1+
 
